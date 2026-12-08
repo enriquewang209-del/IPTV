@@ -18,8 +18,7 @@ max_lines_per_channel = 8
 # 每个 URL 都是一个 IPTV 直播源文件（支持 m3u 或 txt 格式）
 # main.py 会依次请求这些地址，提取频道名和播放地址
 # 注：被注释掉的源暂时停用，可取消注释启用
-source_urls = [
-    
+source_urls = [https://iptv.yang-1989.xyz/playlist.m3u    
 ]
 
 # ── 酒店源 ────────────────────────────────────────────
@@ -67,7 +66,7 @@ announcements = [
 #   1. M3U 头部的 x-tvg-url 属性，供播放器读取节目指南
 #   2. 频道 ID 映射（{频道名: tvg-id}），让播放器正确显示节目单
 # 建议将最全面的源放在最后，作为保底
-epg_urls = [
+epg_urls = [https://iptv.yang-1989.xyz/epg.xml.gz
  
 ]
 
